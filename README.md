@@ -14,7 +14,7 @@ El proyecto está preparado como sitio estático. Para publicarlo en Cloudflare 
 1. Conecta únicamente el repositorio `serviciochat/Web`.
 2. Selecciona la rama `main`.
 3. Deja el comando de compilación vacío.
-4. Usa `/` como directorio de salida.
+4. Usa `.` como directorio de salida (la raíz del repositorio).
 
 ## Pendiente antes de publicación definitiva
 - Revisar el diseño visual en móvil y escritorio.
