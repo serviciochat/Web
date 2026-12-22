@@ -11,7 +11,7 @@ Sitio web estático de NORBIDATA, preparado para publicarse con **GitHub Pages**
 1. Abre el repositorio `serviciochat/Web` en GitHub.
 2. Entra en **Settings → Pages**.
 3. En **Build and deployment**, selecciona **Deploy from a branch**.
-4. En **Branch**, selecciona `main` y la carpeta `/ (root)).
+4. En **Branch**, selecciona `main` y la carpeta `/ (root)`.
 5. Pulsa **Save** y espera a que GitHub Pages complete la publicación.
 
 No necesita comando de compilación ni carpeta `dist`: GitHub Pages sirve directamente el archivo `index.html` de la raíz.
